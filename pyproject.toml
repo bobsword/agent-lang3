@@ -1,0 +1,24 @@
+[project]
+name = "agent-lang3"
+version = "0.1.0"
+description = "AgentLang source-to-source compiler and runtime"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[project.scripts]
+al = "agentlang.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.10,<0.11"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+module-name = "agentlang"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

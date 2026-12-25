@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "desktop-commander": {
+      "command": "npx",
+      "args": ["-y", "@wonderwhy-er/desktop-commander"]
+    }
+  },
+  "allowedDirectories": ["D:\\Codes\\python\\agent-lang3"]
+}
